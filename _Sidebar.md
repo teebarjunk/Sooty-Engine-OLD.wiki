@@ -1,5 +1,4 @@
-Home
 
 # Scripting
-Overview
-Internal Chapters
+- [Overview](https://github.com/teebarjunk/Sooty-Engine/wiki/Scripting:-Language-Overview)
+- [Internal Chapters](https://github.com/teebarjunk/Sooty-Engine/wiki/Scripting:-Internal-Chapters)
